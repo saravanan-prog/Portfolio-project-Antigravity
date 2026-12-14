@@ -10,6 +10,25 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+  <label for="menu-toggle" class="menu-btn" aria-label="Toggle menu">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </label>
+
+  <aside class="sidebar">
+    <div class="sidebar-brand">Saravanan Durai</div>
+    <nav class="sidebar-nav">
+      <a href="index.html" class="nav-link active">Home</a>
+      <a href="education.html" class="nav-link">Education</a>
+      <a href="exprience.html" class="nav-link">Experience</a>
+      <a href="Saravanan-Resume.pdf" download="Saravanan-Resume.pdf" class="nav-link">Download Resume</a>
+    </nav>
+  </aside>
+
   <div class="bg-orb orb-1"></div>
   <div class="bg-orb orb-2"></div>
 
@@ -24,24 +43,6 @@
       <p class="tagline">
         Building intelligent, scalable web applications powered by modern full-stack engineering and generative AI.
       </p>
-
-      <div class="actions">
-        <a href="Saravanan-Resume.pdf" download="Saravanan-Resume.pdf" class="btn btn-secondary">
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-            <polyline points="7 10 12 15 17 10"></polyline>
-            <line x1="12" y1="15" x2="12" y2="3"></line>
-          </svg>
-          <span>Download Resume</span>
-        </a>
-        <a href="education.html" class="btn btn-primary">
-          <span>Go Next</span>
-          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <line x1="5" y1="12" x2="19" y2="12"></line>
-            <polyline points="12 5 19 12 12 19"></polyline>
-          </svg>
-        </a>
-      </div>
     </section>
   </main>
 </body>
