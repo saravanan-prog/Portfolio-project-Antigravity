@@ -18,6 +18,10 @@ body {
   min-height: 100vh;
   font-family: "Inter", system-ui, -apple-system, sans-serif;
   background-color: var(--bg);
+  background-image:
+    radial-gradient(rgba(148, 163, 184, 0.12) 1px, transparent 1px),
+    linear-gradient(160deg, #0f172a 0%, #111827 55%, #090d16 100%);
+  background-size: 24px 24px, 100% 100%;
   color: var(--text-primary);
   display: flex;
   align-items: center;
@@ -30,8 +34,8 @@ body {
 .bg-orb {
   position: fixed;
   border-radius: 50%;
-  filter: blur(90px);
-  opacity: 0.45;
+  filter: blur(110px);
+  opacity: 0.16;
   z-index: 0;
   pointer-events: none;
 }
@@ -71,6 +75,25 @@ body {
 
 .hero-card {
   text-align: center;
+}
+
+.avatar-wrap {
+  width: 124px;
+  height: 124px;
+  margin: 0 auto 20px;
+  padding: 4px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+  box-shadow: 0 0 32px rgba(6, 182, 212, 0.35);
+}
+
+.avatar {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  border: 3px solid var(--bg);
 }
 
 .badge {
@@ -117,6 +140,8 @@ body {
 .actions {
   display: flex;
   justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
 }
 
 .btn {
